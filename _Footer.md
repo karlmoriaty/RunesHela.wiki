@@ -1,1 +1,1 @@
-RunesHela 1.0.0 · Apache-2.0 · [Issues](https://github.com/karlmoriaty/RunesHela/issues) · [Releases](https://github.com/karlmoriaty/RunesHela/releases)
+<img src="https://raw.githubusercontent.com/karlmoriaty/RunesHela/main/docs/assets/karlmoriaty-logo-128.png" width="20" height="20" alt="karlmoriaty"> **RunesHela** 1.0.0 · Apache-2.0 · built by [karlmoriaty](https://github.com/karlmoriaty) · 3070687583@qq.com · [Issues](https://github.com/karlmoriaty/RunesHela/issues) · [Releases](https://github.com/karlmoriaty/RunesHela/releases)
